@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="王佳慧的个人网站，记录 AI 产品、Agent 与产品设计实践。">
+  <title>王佳慧 · AI 产品经理</title>
+  <link rel="preload" href="./assets/ChillZhuo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+  <script src="./chapter-pull.js" defer></script>
+  <script src="./header-scroll.js" defer></script>
+  <script src="./project-details.js" defer></script>
+  <script src="./layout.js" defer></script>
+  <script src="./education-axis.js" defer></script>
+  <script src="./language.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <nav class="navigation" aria-label="主导航">
+        <button class="nav-button experience-link" type="button" data-select="navigation" data-scroll-target="jilin-education">
+          <img class="personal-ip" src="./assets/personal-ip-clean.png" alt="" width="33" height="48">
+          <span>个人经历</span>
+        </button>
+        <button class="nav-button" type="button" data-select="navigation" data-scroll-target="portfolio-work">作品集</button>
+        <button class="nav-button language" type="button" data-select="navigation" aria-label="语言选择：中文 / EN">
+          <img src="./assets/globe-clean.png" alt="" width="27" height="27">
+          <span>中文 / <span lang="en">EN</span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="introduction">
+        <h1 id="introduction"><span class="greeting-line">你好，</span><span class="introduction-line">我是<span class="name-tag">王佳慧<span class="role" aria-label="AI PM"><span aria-hidden="true" style="--letter:0">A</span><span aria-hidden="true" style="--letter:1">I</span><span class="role-gap" aria-hidden="true" style="--letter:2">P</span><span aria-hidden="true" style="--letter:3">M</span></span></span>。</span></h1>
+        <p class="slogan">从数据里找问题，把想法做成产品。</p>
+      </section>
+
+      <section class="journey" aria-label="个人经历时间线">
+        <div class="journey-scroll">
+          <div class="journey-stage">
+            <svg class="journey-art" viewBox="0 0 1220 260" fill="none" aria-hidden="true" focusable="false">
+              <!-- The route meets both bottom ends of the approved bridge outline. -->
+              <path class="route" d="M 0.000 197.46 L 2.069 197.44 L 4.128 197.41 L 6.197 197.36 L 8.256 197.3 L 10.326 197.2 L 12.385 197.07 L 14.454 196.93 L 16.513 196.76 L 18.582 196.59 L 20.641 196.43 L 22.710 196.28 L 24.779 196.16 L 26.838 196.05 L 28.908 195.96 L 30.967 195.88 L 33.036 195.8 L 35.095 195.72 L 37.164 195.63 L 39.223 195.55 L 41.292 195.48 L 43.351 195.44 L 45.420 195.43 L 47.409 195.43 L 49.407 195.45 L 51.396 195.48 L 53.384 195.53 L 55.383 195.59 L 57.371 195.67 L 59.370 195.78 L 61.358 195.9 L 63.346 196.03 L 65.345 196.17 L 67.333 196.31 L 69.322 196.44 L 71.320 196.57 L 73.309 196.68 L 75.307 196.8 L 77.296 196.91 L 79.284 197.03 L 81.282 197.17 L 83.271 197.32 L 85.259 197.49 L 87.258 197.68 L 89.246 197.88 L 91.235 198.08 L 93.233 198.27 L 95.221 198.45 L 97.220 198.61 L 99.208 198.75 L 101.197 198.87 L 103.195 198.97 L 105.184 199.06 L 107.172 199.15 L 109.171 199.23 L 111.159 199.31 L 113.157 199.39 L 115.146 199.46 L 117.134 199.51 L 119.133 199.55 L 121.121 199.56 L 123.140 199.57 L 125.159 199.61 L 127.177 199.67 L 129.196 199.74 L 131.215 199.81 L 133.233 199.89 L 135.252 199.97 L 137.271 200.06 L 139.289 200.16 L 141.308 200.27 L 143.327 200.39 L 145.345 200.55 L 147.364 200.72 L 149.383 200.92 L 151.401 201.13 L 153.420 201.34 L 155.439 201.54 L 157.458 201.73 L 159.476 201.91 L 161.495 202.06 L 163.514 202.2 L 165.532 202.33 L 167.551 202.45 L 169.570 202.57 L 171.588 202.7 L 173.607 202.84 L 175.626 202.97 L 177.644 203.1 L 179.663 203.22 L 181.682 203.32 L 183.700 203.39 L 185.719 203.44 L 187.738 203.46 L 189.757 203.45 L 191.775 203.45 L 193.794 203.42 L 195.813 203.38 L 197.831 203.31 L 199.850 203.23 L 201.869 203.14 L 203.887 203.05 L 205.906 202.96 L 207.925 202.87 L 209.943 202.79 L 211.962 202.71 L 213.981 202.63 L 215.999 202.55 L 218.018 202.45 L 220.037 202.33 L 222.055 202.19 L 224.074 202.04 L 226.093 201.88 L 228.112 201.72 L 230.130 201.56 L 232.149 201.43 L 234.168 201.31 L 236.186 201.22 L 238.205 201.14 L 240.224 201.07 L 242.242 201.01 L 244.261 200.95 L 246.280 200.89 L 248.298 200.82 L 250.317 200.75 L 252.336 200.67 L 254.354 200.61 L 256.373 200.55 L 258.392 200.52 L 260.411 200.5 L 262.429 200.5 L 264.448 200.48 L 266.467 200.44 L 268.485 200.4 L 270.504 200.34 L 272.523 200.28 L 274.541 200.21 L 276.560 200.13 L 278.579 200.04 L 280.597 199.92 L 282.616 199.77 L 284.635 199.61 L 286.653 199.43 L 288.672 199.25 L 290.691 199.07 L 292.710 198.9 L 294.728 198.74 L 296.747 198.61 L 298.766 198.5 L 300.784 198.4 L 302.803 198.3 L 304.822 198.21 L 306.840 198.11 L 308.859 198.01 L 310.878 197.9 L 312.896 197.8 L 314.915 197.7 L 316.934 197.63 L 318.952 197.57 L 320.971 197.54 L 322.990 197.54 L 325.009 197.53 L 327.027 197.56 L 329.046 197.62 L 331.065 197.71 L 333.083 197.83 L 335.102 197.97 L 337.121 198.13 L 339.139 198.27 L 341.158 198.41 L 343.177 198.53 L 345.195 198.63 L 347.214 198.73 L 349.233 198.82 L 351.251 198.92 L 353.270 199.02 L 355.289 199.13 L 357.307 199.23 L 359.326 199.31 L 361.345 199.37 L 363.364 199.38 L 365.413 199.4 L 367.461 199.45 L 369.500 199.51 L 371.549 199.6 L 373.598 199.69 L 375.647 199.79 L 377.686 199.9 L 379.735 200.01 L 381.784 200.14 L 383.833 200.29 L 385.882 200.46 L 387.921 200.65 L 389.970 200.87 L 392.019 201.1 L 394.068 201.34 L 396.107 201.58 L 398.156 201.81 L 400.205 202.03 L 402.254 202.23 L 404.303 202.4 L 406.341 202.57 L 408.390 202.72 L 410.439 202.88 L 412.488 203.04 L 414.527 203.22 L 416.576 203.39 L 418.625 203.57 L 420.674 203.75 L 422.723 203.92 L 424.762 204.07 L 426.811 204.19 L 428.860 204.29 L 430.909 204.36 L 432.948 204.41 L 434.997 204.44 L 437.046 204.46 L 439.064 204.46 L 441.083 204.42 L 443.102 204.36 L 445.120 204.28 L 447.139 204.19 L 449.158 204.1 L 451.176 204 L 453.195 203.91 L 455.214 203.81 L 457.232 203.69 L 459.251 203.56 L 461.270 203.4 L 463.289 203.22 L 465.307 203.03 L 467.326 202.82 L 469.345 202.61 L 471.363 202.42 L 473.382 202.24 L 475.401 202.08 L 477.419 201.96 L 479.438 201.85 L 481.457 201.76 L 483.475 201.68 L 485.494 201.61 L 487.513 201.55 L 489.531 201.5 L 491.550 201.47 L 493.539 201.47 L 495.517 201.43 L 497.505 201.36 L 499.494 201.26 L 501.472 201.13 L 503.460 201 L 505.449 200.86 L 507.427 200.73 L 509.416 200.61 L 511.404 200.5 L 513.382 200.4 L 515.371 200.3 L 517.359 200.19 L 519.337 200.07 L 521.326 199.95 L 523.314 199.82 L 525.292 199.69 L 527.281 199.59 L 529.269 199.51 L 531.248 199.46 L 533.236 199.45 L 533.236 200.55 L 531.248 200.55 L 529.269 200.59 L 527.281 200.66 L 525.292 200.76 L 523.314 200.88 L 521.326 201 L 519.337 201.13 L 517.359 201.25 L 515.371 201.36 L 513.382 201.46 L 511.404 201.56 L 509.416 201.68 L 507.427 201.8 L 505.449 201.93 L 503.460 202.07 L 501.472 202.21 L 499.494 202.33 L 497.505 202.43 L 495.517 202.5 L 493.539 202.53 L 491.550 202.53 L 489.531 202.54 L 487.513 202.58 L 485.494 202.63 L 483.475 202.68 L 481.457 202.74 L 479.438 202.82 L 477.419 202.91 L 475.401 203.02 L 473.382 203.16 L 471.363 203.33 L 469.345 203.52 L 467.326 203.71 L 465.307 203.92 L 463.289 204.11 L 461.270 204.29 L 459.251 204.45 L 457.232 204.59 L 455.214 204.72 L 453.195 204.83 L 451.176 204.94 L 449.158 205.05 L 447.139 205.16 L 445.120 205.27 L 443.102 205.37 L 441.083 205.46 L 439.064 205.51 L 437.046 205.54 L 434.997 205.54 L 432.948 205.53 L 430.909 205.49 L 428.860 205.43 L 426.811 205.35 L 424.762 205.23 L 422.723 205.09 L 420.674 204.93 L 418.625 204.75 L 416.576 204.57 L 414.527 204.39 L 412.488 204.22 L 410.439 204.05 L 408.390 203.89 L 406.341 203.72 L 404.303 203.55 L 402.254 203.37 L 400.205 203.17 L 398.156 202.95 L 396.107 202.72 L 394.068 202.48 L 392.019 202.24 L 389.970 202.01 L 387.921 201.8 L 385.882 201.61 L 383.833 201.45 L 381.784 201.31 L 379.735 201.19 L 377.686 201.09 L 375.647 200.99 L 373.598 200.9 L 371.549 200.81 L 369.500 200.74 L 367.461 200.67 L 365.413 200.63 L 363.364 200.62 L 361.345 200.6 L 359.326 200.54 L 357.307 200.45 L 355.289 200.34 L 353.270 200.22 L 351.251 200.1 L 349.233 199.98 L 347.214 199.87 L 345.195 199.75 L 343.177 199.62 L 341.158 199.48 L 339.139 199.32 L 337.121 199.15 L 335.102 198.98 L 333.083 198.82 L 331.065 198.68 L 329.046 198.57 L 327.027 198.5 L 325.009 198.46 L 322.990 198.46 L 320.971 198.46 L 318.952 198.49 L 316.934 198.54 L 314.915 198.62 L 312.896 198.72 L 310.878 198.84 L 308.859 198.95 L 306.840 199.07 L 304.822 199.18 L 302.803 199.28 L 300.784 199.39 L 298.766 199.5 L 296.747 199.62 L 294.728 199.76 L 292.710 199.92 L 290.691 200.09 L 288.672 200.28 L 286.653 200.46 L 284.635 200.64 L 282.616 200.8 L 280.597 200.94 L 278.579 201.06 L 276.560 201.15 L 274.541 201.23 L 272.523 201.29 L 270.504 201.35 L 268.485 201.4 L 266.467 201.44 L 264.448 201.48 L 262.429 201.5 L 260.411 201.5 L 258.392 201.52 L 256.373 201.57 L 254.354 201.63 L 252.336 201.71 L 250.317 201.8 L 248.298 201.89 L 246.280 201.97 L 244.261 202.06 L 242.242 202.14 L 240.224 202.22 L 238.205 202.3 L 236.186 202.4 L 234.168 202.52 L 232.149 202.65 L 230.130 202.8 L 228.112 202.97 L 226.093 203.14 L 224.074 203.31 L 222.055 203.46 L 220.037 203.6 L 218.018 203.72 L 215.999 203.82 L 213.981 203.9 L 211.962 203.97 L 209.943 204.03 L 207.925 204.1 L 205.906 204.17 L 203.887 204.24 L 201.869 204.32 L 199.850 204.4 L 197.831 204.46 L 195.813 204.51 L 193.794 204.54 L 191.775 204.55 L 189.757 204.55 L 187.738 204.54 L 185.719 204.51 L 183.700 204.46 L 181.682 204.38 L 179.663 204.29 L 177.644 204.17 L 175.626 204.04 L 173.607 203.91 L 171.588 203.78 L 169.570 203.65 L 167.551 203.53 L 165.532 203.41 L 163.514 203.28 L 161.495 203.15 L 159.476 202.99 L 157.458 202.81 L 155.439 202.62 L 153.420 202.41 L 151.401 202.19 L 149.383 201.97 L 147.364 201.76 L 145.345 201.57 L 143.327 201.41 L 141.308 201.26 L 139.289 201.13 L 137.271 201.02 L 135.252 200.92 L 133.233 200.82 L 131.215 200.73 L 129.196 200.64 L 127.177 200.56 L 125.159 200.5 L 123.140 200.46 L 121.121 200.44 L 119.133 200.43 L 117.134 200.4 L 115.146 200.36 L 113.157 200.3 L 111.159 200.24 L 109.171 200.17 L 107.172 200.1 L 105.184 200.04 L 103.195 199.97 L 101.197 199.88 L 99.208 199.78 L 97.220 199.67 L 95.221 199.53 L 93.233 199.37 L 91.235 199.19 L 89.246 199.01 L 87.258 198.82 L 85.259 198.64 L 83.271 198.48 L 81.282 198.33 L 79.284 198.2 L 77.296 198.08 L 75.307 197.97 L 73.309 197.85 L 71.320 197.73 L 69.322 197.61 L 67.333 197.47 L 65.345 197.32 L 63.346 197.18 L 61.358 197.04 L 59.370 196.91 L 57.371 196.81 L 55.383 196.72 L 53.384 196.66 L 51.396 196.61 L 49.407 196.59 L 47.409 196.58 L 45.420 196.57 L 43.351 196.6 L 41.292 196.65 L 39.223 196.73 L 37.164 196.82 L 35.095 196.92 L 33.036 197.01 L 30.967 197.1 L 28.908 197.19 L 26.838 197.28 L 24.779 197.39 L 22.710 197.52 L 20.641 197.66 L 18.582 197.82 L 16.513 197.98 L 14.454 198.14 L 12.385 198.28 L 10.326 198.38 L 8.256 198.46 L 6.197 198.51 L 4.128 198.54 L 2.069 198.55 L 0.000 198.54 Z  M 646.120 199.48 L 648.137 199.46 L 650.154 199.44 L 652.171 199.4 L 654.189 199.33 L 656.206 199.25 L 658.223 199.13 L 660.240 198.99 L 662.257 198.82 L 664.274 198.64 L 666.292 198.44 L 668.309 198.24 L 670.326 198.05 L 672.343 197.87 L 674.360 197.7 L 676.377 197.54 L 678.394 197.39 L 680.412 197.23 L 682.429 197.07 L 684.446 196.9 L 686.463 196.72 L 688.480 196.52 L 690.497 196.33 L 692.515 196.14 L 694.532 195.97 L 696.549 195.82 L 698.566 195.7 L 700.583 195.61 L 702.600 195.54 L 704.617 195.49 L 706.635 195.46 L 708.652 195.44 L 710.669 195.44 L 712.646 195.47 L 714.633 195.51 L 716.609 195.56 L 718.596 195.62 L 720.573 195.67 L 722.560 195.73 L 724.537 195.78 L 726.514 195.84 L 728.501 195.9 L 730.477 195.98 L 732.464 196.09 L 734.441 196.21 L 736.428 196.35 L 738.405 196.49 L 740.382 196.64 L 742.368 196.77 L 744.345 196.89 L 746.332 196.99 L 748.309 197.06 L 750.296 197.13 L 752.273 197.18 L 754.249 197.23 L 756.236 197.28 L 758.213 197.34 L 760.200 197.39 L 762.177 197.44 L 764.164 197.48 L 766.141 197.5 L 768.158 197.51 L 770.175 197.54 L 772.192 197.58 L 774.209 197.63 L 776.226 197.69 L 778.244 197.74 L 780.261 197.79 L 782.278 197.83 L 784.295 197.86 L 786.312 197.9 L 788.329 197.94 L 790.346 198 L 792.364 198.07 L 794.381 198.17 L 796.398 198.27 L 798.415 198.39 L 800.432 198.51 L 802.449 198.62 L 804.467 198.71 L 806.484 198.79 L 808.501 198.85 L 810.518 198.89 L 812.535 198.92 L 814.552 198.95 L 816.569 198.98 L 818.587 199.03 L 820.604 199.08 L 822.621 199.14 L 824.638 199.2 L 826.655 199.27 L 828.672 199.32 L 830.689 199.36 L 832.707 199.39 L 834.724 199.4 L 836.741 199.4 L 838.758 199.42 L 840.775 199.45 L 842.792 199.49 L 844.810 199.54 L 846.827 199.6 L 848.844 199.67 L 850.861 199.76 L 852.878 199.87 L 854.895 200 L 856.912 200.15 L 858.930 200.32 L 860.947 200.5 L 862.964 200.69 L 864.981 200.86 L 866.998 201.03 L 869.015 201.17 L 871.033 201.31 L 873.050 201.43 L 875.067 201.56 L 877.084 201.68 L 879.101 201.82 L 881.118 201.97 L 883.135 202.13 L 885.153 202.3 L 887.170 202.48 L 889.187 202.65 L 891.204 202.81 L 893.221 202.96 L 895.238 203.08 L 897.256 203.18 L 899.273 203.26 L 901.290 203.32 L 903.307 203.38 L 905.324 203.42 L 907.341 203.46 L 909.358 203.48 L 911.406 203.48 L 913.453 203.46 L 915.491 203.44 L 917.538 203.41 L 919.585 203.38 L 921.633 203.34 L 923.670 203.29 L 925.718 203.23 L 927.765 203.15 L 929.812 203.05 L 931.860 202.92 L 933.897 202.78 L 935.945 202.63 L 937.992 202.47 L 940.039 202.32 L 942.077 202.18 L 944.124 202.06 L 946.171 201.95 L 948.219 201.86 L 950.266 201.77 L 952.304 201.68 L 954.351 201.58 L 956.398 201.46 L 958.446 201.34 L 960.483 201.21 L 962.531 201.07 L 964.578 200.94 L 966.625 200.82 L 968.673 200.72 L 970.710 200.64 L 972.758 200.59 L 974.805 200.55 L 976.852 200.52 L 978.890 200.5 L 980.937 200.49 L 982.985 200.48 L 985.032 200.48 L 987.079 200.47 L 989.127 200.44 L 991.174 200.39 L 993.222 200.31 L 995.269 200.22 L 997.316 200.1 L 999.364 199.98 L 1001.401 199.86 L 1003.449 199.74 L 1005.496 199.63 L 1007.543 199.53 L 1009.591 199.43 L 1011.638 199.33 L 1013.686 199.23 L 1015.733 199.11 L 1017.780 198.98 L 1019.828 198.83 L 1021.875 198.66 L 1023.923 198.49 L 1025.970 198.32 L 1028.017 198.16 L 1030.065 198.02 L 1032.112 197.91 L 1034.160 197.82 L 1036.197 197.74 L 1038.244 197.69 L 1040.292 197.64 L 1042.339 197.59 L 1044.387 197.55 L 1046.434 197.51 L 1048.481 197.47 L 1050.529 197.45 L 1052.576 197.44 L 1054.553 197.46 L 1056.530 197.48 L 1058.507 197.52 L 1060.494 197.56 L 1062.470 197.61 L 1064.447 197.69 L 1066.424 197.79 L 1068.401 197.91 L 1070.378 198.05 L 1072.365 198.19 L 1074.341 198.33 L 1076.318 198.47 L 1078.295 198.58 L 1080.272 198.68 L 1082.249 198.77 L 1084.225 198.84 L 1086.212 198.91 L 1088.189 198.98 L 1090.166 199.05 L 1092.143 199.14 L 1094.120 199.23 L 1096.096 199.31 L 1098.083 199.39 L 1100.060 199.45 L 1102.037 199.48 L 1104.014 199.49 L 1106.061 199.52 L 1108.109 199.56 L 1110.156 199.61 L 1112.203 199.67 L 1114.261 199.73 L 1116.308 199.8 L 1118.356 199.87 L 1120.403 199.95 L 1122.450 200.05 L 1124.498 200.17 L 1126.545 200.3 L 1128.603 200.46 L 1130.650 200.63 L 1132.698 200.81 L 1134.745 200.97 L 1136.792 201.13 L 1138.840 201.26 L 1140.887 201.38 L 1142.935 201.47 L 1144.982 201.56 L 1147.040 201.64 L 1149.087 201.72 L 1151.134 201.81 L 1153.182 201.91 L 1155.229 202.01 L 1157.277 202.12 L 1159.324 202.21 L 1161.382 202.29 L 1163.429 202.35 L 1165.476 202.39 L 1167.524 202.4 L 1169.571 202.4 L 1171.588 202.39 L 1173.605 202.33 L 1175.623 202.24 L 1177.640 202.11 L 1179.657 201.94 L 1181.674 201.76 L 1183.691 201.57 L 1185.708 201.37 L 1187.726 201.18 L 1189.743 200.99 L 1191.760 200.8 L 1193.777 200.6 L 1195.794 200.39 L 1197.811 200.17 L 1199.828 199.93 L 1201.846 199.68 L 1203.863 199.43 L 1205.880 199.19 L 1207.897 198.98 L 1209.914 198.79 L 1211.931 198.64 L 1213.949 198.53 L 1215.966 198.46 L 1217.983 198.42 L 1220.000 198.4 L 1220.000 199.6 L 1217.983 199.61 L 1215.966 199.64 L 1213.949 199.71 L 1211.931 199.81 L 1209.914 199.95 L 1207.897 200.13 L 1205.880 200.34 L 1203.863 200.57 L 1201.846 200.82 L 1199.828 201.07 L 1197.811 201.31 L 1195.794 201.54 L 1193.777 201.75 L 1191.760 201.95 L 1189.743 202.15 L 1187.726 202.35 L 1185.708 202.55 L 1183.691 202.75 L 1181.674 202.95 L 1179.657 203.14 L 1177.640 203.31 L 1175.623 203.44 L 1173.605 203.54 L 1171.588 203.6 L 1169.571 203.6 L 1167.524 203.6 L 1165.476 203.58 L 1163.429 203.53 L 1161.382 203.46 L 1159.324 203.37 L 1157.277 203.26 L 1155.229 203.14 L 1153.182 203.01 L 1151.134 202.89 L 1149.087 202.78 L 1147.040 202.67 L 1144.982 202.57 L 1142.935 202.46 L 1140.887 202.35 L 1138.840 202.21 L 1136.792 202.07 L 1134.745 201.9 L 1132.698 201.72 L 1130.650 201.54 L 1128.603 201.37 L 1126.545 201.21 L 1124.498 201.07 L 1122.450 200.96 L 1120.403 200.87 L 1118.356 200.79 L 1116.308 200.73 L 1114.261 200.68 L 1112.203 200.63 L 1110.156 200.59 L 1108.109 200.55 L 1106.061 200.52 L 1104.014 200.51 L 1102.037 200.51 L 1100.060 200.48 L 1098.083 200.43 L 1096.096 200.36 L 1094.120 200.28 L 1092.143 200.19 L 1090.166 200.1 L 1088.189 200.03 L 1086.212 199.95 L 1084.225 199.88 L 1082.249 199.81 L 1080.272 199.72 L 1078.295 199.62 L 1076.318 199.49 L 1074.341 199.36 L 1072.365 199.21 L 1070.378 199.07 L 1068.401 198.94 L 1066.424 198.82 L 1064.447 198.73 L 1062.470 198.66 L 1060.494 198.61 L 1058.507 198.58 L 1056.530 198.57 L 1054.553 198.56 L 1052.576 198.56 L 1050.529 198.58 L 1048.481 198.63 L 1046.434 198.68 L 1044.387 198.74 L 1042.339 198.8 L 1040.292 198.87 L 1038.244 198.93 L 1036.197 199 L 1034.160 199.08 L 1032.112 199.18 L 1030.065 199.3 L 1028.017 199.44 L 1025.970 199.6 L 1023.923 199.76 L 1021.875 199.93 L 1019.828 200.08 L 1017.780 200.22 L 1015.733 200.34 L 1013.686 200.44 L 1011.638 200.52 L 1009.591 200.6 L 1007.543 200.68 L 1005.496 200.76 L 1003.449 200.85 L 1001.401 200.96 L 999.364 201.07 L 997.316 201.18 L 995.269 201.28 L 993.222 201.36 L 991.174 201.43 L 989.127 201.48 L 987.079 201.51 L 985.032 201.52 L 982.985 201.52 L 980.937 201.53 L 978.890 201.55 L 976.852 201.57 L 974.805 201.6 L 972.758 201.64 L 970.710 201.7 L 968.673 201.78 L 966.625 201.88 L 964.578 202 L 962.531 202.12 L 960.483 202.25 L 958.446 202.38 L 956.398 202.5 L 954.351 202.6 L 952.304 202.69 L 950.266 202.77 L 948.219 202.84 L 946.171 202.92 L 944.124 203.01 L 942.077 203.12 L 940.039 203.25 L 937.992 203.39 L 935.945 203.53 L 933.897 203.68 L 931.860 203.82 L 929.812 203.94 L 927.765 204.05 L 925.718 204.13 L 923.670 204.2 L 921.633 204.26 L 919.585 204.31 L 917.538 204.36 L 915.491 204.41 L 913.453 204.45 L 911.406 204.49 L 909.358 204.52 L 907.341 204.51 L 905.324 204.5 L 903.307 204.47 L 901.290 204.44 L 899.273 204.39 L 897.256 204.33 L 895.238 204.24 L 893.221 204.13 L 891.204 204 L 889.187 203.84 L 887.170 203.67 L 885.153 203.5 L 883.135 203.32 L 881.118 203.16 L 879.101 203.01 L 877.084 202.86 L 875.067 202.73 L 873.050 202.6 L 871.033 202.47 L 869.015 202.33 L 866.998 202.18 L 864.981 202.01 L 862.964 201.83 L 860.947 201.64 L 858.930 201.46 L 856.912 201.29 L 854.895 201.14 L 852.878 201.02 L 850.861 200.91 L 848.844 200.83 L 846.827 200.77 L 844.810 200.72 L 842.792 200.68 L 840.775 200.64 L 838.758 200.62 L 836.741 200.6 L 834.724 200.61 L 832.707 200.6 L 830.689 200.58 L 828.672 200.53 L 826.655 200.48 L 824.638 200.41 L 822.621 200.33 L 820.604 200.26 L 818.587 200.19 L 816.569 200.13 L 814.552 200.08 L 812.535 200.03 L 810.518 199.98 L 808.501 199.91 L 806.484 199.83 L 804.467 199.73 L 802.449 199.62 L 800.432 199.49 L 798.415 199.35 L 796.398 199.22 L 794.381 199.1 L 792.364 199 L 790.346 198.91 L 788.329 198.85 L 786.312 198.81 L 784.295 198.77 L 782.278 198.74 L 780.261 198.7 L 778.244 198.66 L 776.226 198.62 L 774.209 198.58 L 772.192 198.54 L 770.175 198.51 L 768.158 198.5 L 766.141 198.5 L 764.164 198.49 L 762.177 198.46 L 760.200 198.42 L 758.213 198.37 L 756.236 198.32 L 754.249 198.27 L 752.273 198.22 L 750.296 198.17 L 748.309 198.11 L 746.332 198.03 L 744.345 197.93 L 742.368 197.8 L 740.382 197.67 L 738.405 197.52 L 736.428 197.37 L 734.441 197.23 L 732.464 197.1 L 730.477 197 L 728.501 196.92 L 726.514 196.86 L 724.537 196.8 L 722.560 196.76 L 720.573 196.72 L 718.596 196.67 L 716.609 196.63 L 714.633 196.59 L 712.646 196.57 L 710.669 196.56 L 708.652 196.58 L 706.635 196.62 L 704.617 196.67 L 702.600 196.74 L 700.583 196.82 L 698.566 196.93 L 696.549 197.07 L 694.532 197.23 L 692.515 197.41 L 690.497 197.61 L 688.480 197.8 L 686.463 198 L 684.446 198.18 L 682.429 198.34 L 680.412 198.49 L 678.394 198.64 L 676.377 198.78 L 674.360 198.92 L 672.343 199.07 L 670.326 199.24 L 668.309 199.41 L 666.292 199.59 L 664.274 199.77 L 662.257 199.94 L 660.240 200.09 L 658.223 200.22 L 656.206 200.32 L 654.189 200.4 L 652.171 200.45 L 650.154 200.49 L 648.137 200.51 L 646.120 200.52 Z"/>
+              <path class="route-join" d="M 533.236 200 L 544.5888 200 M 634.896 200 L 646.12 200" fill="none" stroke="#222" stroke-width="1.08" stroke-linecap="round"/>
+              <image class="scene-art scene-jilin" href="./assets/apple-boat-approved-v3.png" x="91.1685" y="149.1424" width="57.3640" height="53.6616"/>
+              <image class="scene-art scene-iresearch" href="./assets/apple-discovery-approved-v3.png" x="328.0120" y="147.0080" width="66.9760" height="54.0448"/>
+              <image class="scene-art scene-uestc" href="./assets/bridge-thinner-v6.png" x="541.4240" y="139.8320" width="97.1520" height="63.5464"/>
+              <image class="scene-art scene-keep" href="./assets/balloon-taller-v6.png" x="833.0472" y="48.4944" width="36.5056" height="153.4784"/>
+              <image class="scene-art scene-portfolio" href="./assets/apple-harvest-approved-v3.png" x="1080.2760" y="82.1664" width="50.0480" height="119.8648"/>
+            </svg>
+
+            <button class="journey-node" style="--x:9.84%" type="button" data-select="journey" data-node="jilin" data-scroll-target="jilin-education" aria-label="吉林大学，2021年9月至2025年6月">
+              <span class="node-note">从数据开始</span>
+              <span class="node-name">吉林大学</span>
+              <span class="node-date">2021.09—2025.06</span>
+            </button>
+            <button class="journey-node" style="--x:29.51%" type="button" data-select="journey" data-node="iresearch" data-scroll-target="iresearch-detail" aria-label="艾瑞咨询，2025年2月至2025年5月">
+              <span class="node-note">把问题看清楚</span>
+              <span class="node-name">艾瑞咨询</span>
+              <span class="node-date">2025.02—2025.05</span>
+            </button>
+            <button class="journey-node" style="--x:48.36%" type="button" data-select="journey" data-node="uestc" data-scroll-target="uestc-education" aria-label="电子科技大学，2025年9月至2028年6月">
+              <span class="node-note">继续探索方法</span>
+              <span class="node-name">电子科技大学</span>
+              <span class="node-date">2025.09—2028.06</span>
+            </button>
+            <button class="journey-node keep-node" style="--x:68.85%" type="button" data-select="journey" data-node="keep" data-scroll-target="keep-experience" aria-label="Keep，2026年5月至2026年8月">
+              <span class="node-note">让 AI 接住需求</span>
+              <span class="node-name" lang="en">Keep</span>
+              <span class="node-date">2026.05—2026.08</span>
+            </button>
+            <button class="journey-node" style="--x:90.57%" type="button" data-select="journey" data-node="portfolio" data-scroll-target="portfolio-work" aria-label="个人作品集，持续更新">
+              <span class="node-note">让实践结成果实</span>
+              <span class="node-name">个人作品集</span>
+              <span class="node-date">持续更新</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="education" data-station="0.0984" data-next-station="0.2951" data-axis-kind="boat" id="jilin-education" aria-labelledby="jilin-title" tabindex="-1">
+        <div class="education-content">
+          <div class="education-top">
+            <div class="education-heading">
+              <div class="chapter-title-row">
+                <h2 id="jilin-title">吉林大学</h2>
+                <div class="chapter-metadata">
+                  <p class="education-meta">2021.09—2025.06 <span aria-hidden="true"> / </span> 本科</p>
+                  <p class="education-major">大数据管理与应用</p>
+                  <p class="education-average">均分 90.50</p>
+                </div>
+              </div>
+            </div>
+            <aside class="education-slogan jilin-note" aria-label="这一阶段的自述">
+                <p><span class="note-first">世界比想象中更大，</span><br><span class="note-second">我从这里慢慢出发。</span></p>
+              </aside>
+          </div>
+          <div class="education-details">
+            <div class="learning-block">
+              <h3>方法与工具</h3>
+              <dl class="learning-list">
+                <div><dt>编程与数据</dt><dd>Python · MySQL · C 语言</dd></div>
+                  <div><dt>分析与建模</dt><dd>概率统计 · 数据挖掘 · 数据可视化</dd></div>
+                  <div><dt>AI 与算法</dt><dd>机器学习 · 深度学习</dd></div>
+                  <div><dt>业务与决策</dt><dd>运筹学 · 管理统计 · 商业调研</dd></div>
+              </dl>
+            </div>
+            <div class="course-block">
+              <h3>核心课程</h3>
+              <dl class="course-list">
+                <div><dt>数据可视化</dt><dd>96.5</dd></div>
+                <div><dt>Python语言与应用</dt><dd>94.4</dd></div>
+                <div><dt>机器学习</dt><dd>90.2</dd></div>
+                <div><dt>运筹学</dt><dd>96</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+        <div class="education-axis-track">
+        <div class="education-axis" aria-hidden="true">
+          <svg class="education-axis-art" viewBox="0 0 1440 150" fill="none" focusable="false">
+            <path class="education-waterline" fill="#222" d="M 0 109.45 L 1440 109.45 L 1440 110.55 L 0 110.55 Z"/>
+            <image class="education-actor education-boat" href="./assets/apple-boat-approved-v3.png" x="175" y="30" width="90" height="84.18"/>
+          </svg>
+        </div>
+        </div>
+      </section>
+      <section class="education experience-section" id="iresearch-detail" data-station="0.2951" data-next-station="0.4836" data-axis-kind="discovery" aria-labelledby="iresearch-detail-title" tabindex="-1">
+        <div class="education-content">
+          <div class="education-top">
+            <div class="education-heading">
+              <div class="chapter-title-row">
+                <h2 id="iresearch-detail-title">艾瑞咨询</h2>
+                <div class="chapter-metadata">
+                  <p class="education-meta">2025.02—2025.05</p>
+                  <p class="education-major">数据分析师 · 实习</p>
+                </div>
+              </div>
+            </div>
+            <aside class="education-slogan iresearch-note" aria-label="走出熟悉的课堂，看看真实的世界如何运转。">
+                <p><span class="note-first">走出熟悉的课堂，</span><br><span class="note-second">看看真实的世界如何运转。</span></p>
+            </aside>
+          </div>
+          <div class="experience-work">
+            <div class="experience-projects">
+              <details class="experience-project project-disclosure">
+                <summary>
+                  <h4>华润万家消费者洞察平台</h4>
+                  <p>搭建城市、商圈与门店的多维指标体系，协同研发落地地图分析平台，支持选址与运营决策。</p>
+                  <span class="project-cue" aria-hidden="true"></span>
+                </summary>
+                <dl class="project-story project-detail"><div><dt>面对的问题</dt><dd>门店选址与日常运营需要同时理解商业环境和目标客群，分散的数据难以直接支持判断。</dd></div><div><dt>我的工作</dt><dd>负责消费者洞察平台方案设计，整合城市经济、商业体、人口、竞品及自有门店等多源数据，抽象为可分析的多维指标体系。</dd></div><div><dt>落地方式</dt><dd>协同研发基于高德地图落地交互式分析平台，串联城市、商圈与门店三个层级，支持选址与运营决策。</dd></div></dl>
+              </details>
+              <details class="experience-project project-disclosure">
+                <summary>
+                  <h4>Nike 下沉市场智能选址</h4>
+                  <p>串联数据采集、清洗、分析与可视化，筛选 932 个城市；单城市分析效率提升 12 倍。</p>
+                  <span class="project-cue" aria-hidden="true"></span>
+                </summary>
+                <dl class="project-story project-detail"><div><dt>面对的问题</dt><dd>面向全国 932 个城市筛选下沉市场，需要把选址逻辑转成能够批量执行的分析流程。</dd></div><div><dt>我的工作</dt><dd>梳理选址决策逻辑，搭建“数据采集—清洗—分析—可视化—智能分类”自动化工具链。</dd></div><div><dt>项目结果</dt><dd>单城市分析效率提升 12 倍，输出高潜城市及商圈选址结果，辅助门店拓展决策。</dd></div></dl>
+              </details>
+              <details class="experience-project project-disclosure">
+                <summary>
+                  <h4>数字行为标签体系</h4>
+                  <p>把分散行为转成可复用的用户画像，明确标签定义、数据来源与更新机制，支持用户分析与精准营销。</p>
+                  <span class="project-cue" aria-hidden="true"></span>
+                </summary>
+                <dl class="project-story project-detail"><div><dt>面对的问题</dt><dd>线上行为数据分散，难以直接用于用户理解和运营。</dd></div><div><dt>我的工作</dt><dd>构建“数字行为—用户画像—业务应用”标签框架，把用户行为映射为消费场景、职业、家庭构成、汽车品牌等结构化标签。</dd></div><div><dt>能力沉淀</dt><dd>明确标签定义、数据来源及更新机制，沉淀可复用的用户画像能力，支持用户分析与精准营销。</dd></div></dl>
+              </details>
+            </div>
+          </div>
+        </div>
+        <div class="education-axis-track">
+        <div class="education-axis" aria-hidden="true">
+          <svg class="education-axis-art" viewBox="0 0 1440 150" fill="none" focusable="false">
+            <path class="education-waterline" fill="#222" d="M 0 109.45 L 1440 109.45 L 1440 110.55 L 0 110.55 Z"/>
+            <image class="education-actor" href="./assets/apple-discovery-approved-v3.png" x="0" y="41.379999999999995" width="90" height="72.62"/>
+          </svg>
+        </div>
+        </div>
+      </section>
+      <section class="education study-section" id="uestc-education" data-station="0.4836" data-next-station="0.6885" data-axis-kind="bridge" aria-labelledby="uestc-education-title" tabindex="-1">
+        <div class="education-content">
+          <div class="education-top">
+            <div class="education-heading">
+              <div class="chapter-title-row">
+                <h2 id="uestc-education-title">电子科技大学</h2>
+                <div class="chapter-metadata">
+                  <p class="education-meta">2025.09—2028.06 <span aria-hidden="true"> / </span> 硕士</p>
+                  <p class="education-major">管理科学与工程 · 数据科学方向</p>
+                </div>
+              </div>
+            </div>
+            <aside class="education-slogan uestc-note" aria-label="带着一路积攒的好奇，给自己一点继续探索的时间。">
+                <p><span class="note-first">带着一路积攒的好奇，</span><br><span class="note-second">给自己一点继续探索的时间。</span></p>
+              </aside>
+          </div>
+          <div class="experience-work">
+            <div class="experience-projects">
+              <article class="experience-project">
+                <h4>数据科学</h4>
+                <p>沿着数据科学的方向继续学习，关注如何从数据中识别模式、理解问题，让分析有更扎实的方法支撑。</p>
+              </article>
+              <article class="experience-project">
+                <h4>管理与决策</h4>
+                <p>结合管理科学与工程的视角，思考数据分析如何回应业务问题，以及分析结果如何支持判断与决策。</p>
+              </article>
+              <article class="experience-project">
+                <h4>AI 与产品实践</h4>
+                <p>持续关注 AI 产品、Agent 与产品设计，把学习中的方法与实际应用联系起来，逐步积累自己的作品。</p>
+              </article>
+            </div>
+          </div>
+        </div>
+        <div class="education-axis-track">
+        <div class="education-axis" aria-hidden="true">
+          <svg class="education-axis-art" viewBox="0 0 1440 150" fill="none" focusable="false">
+            <path class="education-waterline" fill="#222" d="M 0 109.45 L 1440 109.45 L 1440 110.55 L 0 110.55 Z"/>
+            <image class="education-actor" href="./assets/bridge-thinner-v6.png" x="0" y="34.56999999999999" width="121.44" height="79.43"/>
+          </svg>
+        </div>
+        </div>
+      </section>
+      <section class="education experience-section" id="keep-experience" data-station="0.6885" data-next-station="0.9057" data-axis-kind="balloon" aria-labelledby="keep-experience-title" tabindex="-1">
+        <div class="education-content">
+          <div class="education-top">
+            <div class="education-heading">
+              <div class="chapter-title-row">
+                <h2 id="keep-experience-title" lang="en">Keep</h2>
+                <div class="chapter-metadata">
+                  <p class="education-meta">2026.05—2026.08</p>
+                  <p class="education-major">AI 产品经理 · 实习</p>
+                </div>
+              </div>
+            </div>
+            <aside class="education-slogan keep-note" aria-label="AI的未来还在发生，我想亲手参与其中。">
+                <p><span class="note-first">AI的未来还在发生，</span><br><span class="note-second">我想亲手参与其中。</span></p>
+              </aside>
+          </div>
+          <div class="experience-work">
+            <div class="experience-projects keep-projects">
+              <details class="experience-project project-disclosure">
+                <summary>
+                  <h4>记忆中台</h4>
+                  <p>围绕感知记忆、情景记忆与语义记忆设计接入、沉淀和检索机制，参与长周期评测，支持教练持续理解用户。</p>
+                  <span class="project-cue" aria-hidden="true"></span>
+                </summary>
+                <dl class="project-story project-detail"><div><dt>面对的问题</dt><dd>教练仅依赖近 10 轮对话，难以持续记住用户信息，需要建立跨对话的记忆能力。</dd></div><div><dt>机制设计</dt><dd>基于感知记忆、情景记忆与语义记忆三层架构，负责多源信息接入、LLM 重要性评分、阈值触发及主题聚合机制；独立完成 Chat Agent 的记忆接入方案、检索规则与 Prompt。</dd></div><div><dt>验证方式</dt><dd>参与长周期记忆评测 Benchmark 设计，构建虚拟用户 6 / 12 / 24 个月时间线及 Gold Answer，覆盖写入、检索、回答准确性、拒答、安全与隐私等维度。</dd></div></dl>
+              </details>
+              <details class="experience-project project-disclosure">
+                <summary>
+                  <h4>课程种草 Agent</h4>
+                  <p>基于用户画像与课程标签设计推荐理由，搭建 Dify 工作流，推进评测与 A/B 实验；人工评测通过率达 95%。</p>
+                  <span class="project-cue" aria-hidden="true"></span>
+                </summary>
+                <dl class="project-story project-detail"><div><dt>功能设计</dt><dd>独立设计课程详情页 AI 种草功能，结合用户画像与课程标签搭建 Dify Workflow，生成个性化推荐理由，落地课程详情页与对话场景。</dd></div><div><dt>评测与实验</dt><dd>建立人工评测体系，通过率达 95%；主导一期 A/B 实验，非高活用户课详开练率相对提升 0.57%。</dd></div><div><dt>后续迭代</dt><dd>推动二期切换 Keepace 自研模型，并升级 Prompt 的个性化、专业度与情绪价值；点击用户开练转化率由 53.94% 提升至 57.23%。</dd></div></dl>
+              </details>
+              <details class="experience-project project-disclosure">
+                <summary>
+                  <h4>多实体推荐 Agent</h4>
+                  <p>设计商品、赛事、路线等 6 类实体的推荐链路，制定召回、排序与生成质量的评测标准，支持持续迭代。</p>
+                  <span class="project-cue" aria-hidden="true"></span>
+                </summary>
+                <dl class="project-story project-detail"><div><dt>推荐链路</dt><dd>独立设计覆盖商品、赛事、路线等 6 类实体的推荐 Agent，构建“意图判断—召回—校验—文案生成”链路，结合用户画像实现个性化推荐。</dd></div><div><dt>评测设计</dt><dd>实体侧关注召回相关性与排序质量；生成侧关注幻觉、真人感、上下文衔接与信息诚实性。</dd></div><div><dt>迭代依据</dt><dd>为后续 Badcase 归因与链路优化建立统一的评测标准。</dd></div></dl>
+              </details>
+              <details class="experience-project project-disclosure">
+                <summary>
+                  <h4>意图路由优化</h4>
+                  <p>从 Badcase 出发重构意图判断与 Agent 边界，路由准确率由 79.8% 提升至 90.6%，并通过线上 A/B 实验验证策略。</p>
+                  <span class="project-cue" aria-hidden="true"></span>
+                </summary>
+                <dl class="project-story project-detail"><div><dt>定位问题</dt><dd>独立负责 AI 教练意图路由优化，从 Badcase 中定位 Prompt 框架与 Agent 边界模糊等根因。</dd></div><div><dt>策略调整</dt><dd>重构意图判断逻辑，明确 Agent 的职责边界，路由准确率从 79.8% 提升至 90.6%。</dd></div><div><dt>线上验证</dt><dd>通过 A/B 实验验证策略效果：对话点赞率相对提升 11.02%，点踩率相对下降 6.89%。</dd></div></dl>
+              </details>
+            </div>
+          </div>
+        </div>
+        <div class="education-axis-track">
+        <div class="education-axis" aria-hidden="true">
+          <svg class="education-axis-art" viewBox="0 0 1440 150" fill="none" focusable="false">
+            <path class="education-waterline" fill="#222" d="M 0 109.45 L 1440 109.45 L 1440 110.55 L 0 110.55 Z"/>
+            <image class="education-actor" href="./assets/balloon-taller-v6.png" x="0" y="-94.53" width="49.6" height="208.53"/>
+          </svg>
+        </div>
+        </div>
+      </section>
+      <section class="education portfolio-section" id="portfolio-work" data-station="0.9057" data-next-station="0.9057" data-axis-kind="harvest" aria-labelledby="portfolio-work-title" tabindex="-1">
+        <div class="education-content">
+          <div class="education-top">
+            <div class="education-heading">
+              <div class="chapter-title-row">
+                <h2 id="portfolio-work-title">个人作品集</h2>
+                <div class="chapter-metadata">
+                  <p class="education-meta">持续更新</p>
+                </div>
+              </div>
+            </div>
+            <aside class="education-slogan portfolio-note" aria-label="这一阶段的自述">
+                <p><span class="note-first">把想法做成工具，</span><br><span class="note-second">让时间留下作品。</span></p>
+              </aside>
+          </div>
+          <div class="experience-work">
+            <div class="experience-projects portfolio-projects">
+              <details class="experience-project project-disclosure">
+                <summary>
+                  <h4 class="project-title-with-link" lang="en">PRD Change Manager <a class="project-repository repository-inline" href="https://github.com/Wangjh228/prd-change-manager" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看 PRD Change Manager 源码"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.21.09 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.6-2.81 5.63-5.49 5.93.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3Z"/></svg><span>GitHub</span></a></h4>
+                    <p>一个管理 PRD 版本与需求变更的 Skill：对比版本、梳理改动，确认后局部写回，并保留修订记录。</p>
+                  <span class="project-cue" aria-hidden="true"></span>
+                </summary>
+                <dl class="project-story project-detail"><div><dt>从哪里出发</dt><dd>PRD 多轮迭代中，变更分散在不同版本；既需要准确识别变化，也需要保留文档中未修改的部分与原有格式。</dd></div><div><dt>完整流程</dt><dd>设计并实现需求变更管理 Skill，串联“基线对比—变更识别—影响分析—用户确认—局部写回—回读核验”，把识别变化与确认执行衔接起来。</dd></div><div><dt>记忆与验证</dt><dd>基于 Python 与 SQLite 实现用户、项目、文档三级记忆，保存版本快照、个性化偏好、修订及执行记录；在真实 PRD 多轮迭代中验证版本管理、差异高亮与表格格式维护。</dd></div></dl>
+              </details>
+              <details class="experience-project project-disclosure">
+                <summary>
+                  <h4>iCost 多模态 AI 记账助手</h4>
+                    <p>接入 iCost 的多模态 AI 记账助手：拍张图、说句话，或输入一段文字，自动识别并拆分多笔交易，逐笔确认后记入账本。</p>
+                    <div class="project-resources shortcut-resources" aria-label="iPhone 扫码获取快捷指令">
+                      <figure><img src="./assets/icost-image-qr.png" width="94" height="94" alt="图片记账快捷指令二维码"><figcaption>图片记账</figcaption></figure>
+                      <figure><img src="./assets/icost-voice-qr.png" width="94" height="94" alt="语音记账快捷指令二维码"><figcaption>语音记账</figcaption></figure>
+                      <figure><img src="./assets/icost-text-qr.png" width="94" height="94" alt="文字记账快捷指令二维码"><figcaption>文字记账</figcaption></figure>
+                    </div>
+                  <span class="project-cue" aria-hidden="true"></span>
+                </summary>
+                <dl class="project-story project-detail"><div><dt>从哪里出发</dt><dd>希望保留已有 iCost 账本，同时减少手动录入的成本，因此从原有记账习惯出发增加 AI 入口。</dd></div><div><dt>识别与确认</dt><dd>基于 iOS 快捷指令接入豆包，支持图片、语音与文本三种入口；识别多笔交易后进行结构化拆分，逐笔确认后再写入账本。</dd></div><div><dt>操作体验</dt><dd>配置背部轻点、控制中心与桌面快捷入口，缩短从产生记账需求到完成录入的路径，让 AI 能力融入现有工具。</dd></div></dl>
+              </details>
+            </div>
+          </div>
+        </div>
+        <div class="education-axis-track">
+        <div class="education-axis" aria-hidden="true">
+          <svg class="education-axis-art" viewBox="0 0 1440 150" fill="none" focusable="false">
+            <path class="education-waterline" fill="#222" d="M 0 109.45 L 1440 109.45 L 1440 110.55 L 0 110.55 Z"/>
+            <image class="education-actor" href="./assets/apple-harvest-approved-v3.png" x="0" y="-48.860000000000014" width="68" height="162.86"/>
+          </svg>
+        </div>
+        </div>
+      </section>
+      <footer class="arrival" aria-label="结尾与联系方式">
+        <p class="arrival-close">就先写到这儿。</p>
+        <p class="arrival-links">
+          <a href="mailto:wangjiahui_0830@163.com"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>wangjiahui_0830@163.com</span></a>
+          <a href="https://github.com/Wangjh228" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.21.09 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.6-2.81 5.63-5.49 5.93.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3Z"/></svg><span>github.com/Wangjh228</span></a>
+        </p>
+      </footer>
+      <p id="selection-status" class="visually-hidden" role="status" aria-live="polite"></p>
+    </main>
+  </div>
+</body>
+</html>
+
