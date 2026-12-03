@@ -178,12 +178,21 @@ h1,.slogan { transform:scale(.8); transform-origin:left top; }
 /* Handwritten display text, quiet regular body text and darker subheadings. */
 @font-face {
   font-family:'Website Sans SC';
+  src:url('./assets/NotoSansSC-Light.otf') format('opentype');
+  font-weight:300;
+  font-style:normal;
+  font-display:swap;
+}
+:root { --body-font:'Website Sans SC','PingFang SC','Microsoft YaHei',sans-serif; --body-gray:#767676; --heading-gray:#333333; }
+@font-face {
+  font-family:'Website Sans SC';
   src:url('./assets/NotoSansSC-Regular.otf') format('opentype');
   font-weight:400;
   font-style:normal;
   font-display:swap;
 }
-:root { --body-font:'Website Sans SC','PingFang SC','Microsoft YaHei',sans-serif; --body-gray:#767676; --heading-gray:#333333; }
+body { font-weight:300; font-synthesis:none; }
+.education-content,.education h3,.education .experience-project h4,.project-repository,.project-cue,.shortcut-resources figcaption,.arrival-links { font-weight:300; }
 h1,.slogan,.education h2,.education-slogan,.navigation,.node-name { font-family:var(--hand); }
 .education-content { color:var(--body-gray); }
 .education h2,.education-slogan { color:var(--ink); }
@@ -204,11 +213,12 @@ h1,.slogan,.education h2,.education-slogan,.navigation,.node-name { font-family:
 .journey .node-name { font-family:var(--body-font); font-size:21.25px; color:var(--heading-gray); }
 .journey .node-date,.journey .node-note { font-family:var(--body-font); font-size:18.75px; color:var(--body-gray); }
 .education h2 { font-family:var(--hand); font-size:clamp(96px,7.5vw,128px); line-height:1.12; }
-.education h3,.education .experience-project h4,.education .portfolio-projects h4 { font-size:var(--small-heading-size); font-family:var(--body-font); line-height:1.55; }
+.education h3,.education .experience-project h4,.education .portfolio-projects h4 { font-size:var(--small-heading-size); font-family:var(--body-font); font-weight:400; line-height:1.55; }
 .education .education-meta,.education .education-major,.education .academic-summary,
 .education .education-thought,.education .learning-list,.education .course-list,
 .education .project-story,.education .experience-takeaways,.education .placeholder-label,
 .education .experience-project p:not(.project-context) { font-size:var(--copy-size); font-family:var(--body-font); line-height:1.8; }
+.education .experience-project p:not(.project-context),.education .project-detail dd { font-weight:300; }
 .education .education-slogan { font-family:var(--body-font); color:var(--heading-gray); }
 .education .education-slogan p { font-size:var(--small-heading-size); line-height:1.8; }
 @media (max-width:800px) { .education h2 { font-size:clamp(60px,11.5vw,92px); } }
@@ -356,6 +366,7 @@ h1,.slogan,.education h2,.education-slogan,.navigation,.node-name { font-family:
 .header-slogan[hidden] { display:none; }
 .header-slogan > span { writing-mode:vertical-rl; text-orientation:upright; white-space:nowrap; }
 .header-slogan .vertical-ai { text-combine-upright:all; letter-spacing:0; }
+.project-repository,.project-cue,.shortcut-resources figcaption,.arrival-links { font-weight:300; }
 html[lang="en"] .education .chapter-title-row h2 { font-size:clamp(72px,5.5vw,104px); }
 html[lang="en"] .header-slogan { display:block; width:56px; height:460px; font-size:20px; letter-spacing:0; }
 html[lang="en"] .header-slogan[hidden] { display:none; }
