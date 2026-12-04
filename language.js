@@ -17,6 +17,7 @@
 让实践结成果实|Ideas into practice
 个人作品集|Portfolio
 持续更新|Work in progress
+持续更新ing|Work in progress
 本科|Bachelor's
 大数据管理与应用|Big Data Management and Application
 均分 90.50|Average score: 90.50
@@ -113,7 +114,7 @@ PRD 多轮迭代中，变更分散在不同版本；既需要准确识别变化�
 记忆与验证|Memory & Validation
 基于 Python 与 SQLite 实现用户、项目、文档三级记忆，保存版本快照、个性化偏好、修订及执行记录；在真实 PRD 多轮迭代中验证版本管理、差异高亮与表格格式维护。|Implemented user-, project- and document-level memory with Python and SQLite, storing snapshots, preferences, revisions and execution records. Validated version management, diff highlighting and table-format preservation in real PRD iterations.
 iCost 多模态 AI 记账助手|iCost Multimodal AI Bookkeeping Assistant
-接入 iCost 的多模态 AI 记账助手：拍张图、说句话，或输入一段文字，自动识别并拆分多笔交易，逐笔确认后记入账本。|An AI assistant for iCost: capture an image, speak or type to identify and split multiple transactions, then confirm each one before saving.
+iCost AI 记账助手：拍图、说话或输入文字，自动识别交易，逐笔确认后记账。|An AI assistant for iCost: capture, speak or type. Identify transactions and confirm each one before saving.
 图片记账|Image Entry
 语音记账|Voice Entry
 文字记账|Text Entry
@@ -122,7 +123,16 @@ iCost 多模态 AI 记账助手|iCost Multimodal AI Bookkeeping Assistant
 基于 iOS 快捷指令接入豆包，支持图片、语音与文本三种入口；识别多笔交易后进行结构化拆分，逐笔确认后再写入账本。|Connected Doubao through iOS Shortcuts for image, voice and text inputs. Identified and structured multiple transactions, with individual confirmation before writing to the ledger.
 操作体验|Interaction Design
 配置背部轻点、控制中心与桌面快捷入口，缩短从产生记账需求到完成录入的路径，让 AI 能力融入现有工具。|Added Back Tap, Control Center and Home Screen shortcuts to shorten the path from needing to record an expense to saving it within existing tools.
-就先写到这儿。|More to come.`;
+就先写到这儿。|More to come.
+一个串联面试复盘与后续准备的 Skill，让每次面试留下的经验，都能用在下一次。|A Skill that connects interview reflection with preparation, turning lessons from each interview into a stronger next attempt.
+为什么做|Why I Made It
+为什么做？|Why I Made It
+因为我想听到一句：|Because I want to hear:
+“恭喜你，面试通过啦！”|“Congratulations, you passed the interview!”
+恭喜你，|Congratulations,
+“恭喜你，|“Congratulations,
+面试通过啦！”|you passed the interview!”
+面试通过啦！|you passed the interview!`;
   const dictionary = new Map(pairs.split('\n').map(line => { const i=line.indexOf('|'); return [line.slice(0,i),line.slice(i+1)]; }));
   const button=document.querySelector('.language');
   const walker=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT);
@@ -143,6 +153,9 @@ iCost 多模态 AI 记账助手|iCost Multimodal AI Bookkeeping Assistant
   });
   const attributeEnglish={
     '主导航':'Main navigation','个人经历时间线':'Experience timeline','这一阶段的自述':'A note from this chapter',
+    '在 GitHub 查看 Interview Review Skill 源码':'View Interview Review Skill source on GitHub',
+    '双手合十，期待好消息':'Hands together, hoping for good news',
+    '查看三个记账快捷指令二维码':'Show the three bookkeeping Shortcut QR codes',
     '结尾与联系方式':'Closing and contact','iPhone 扫码获取快捷指令':'Scan with an iPhone to get the Shortcuts',
     '图片记账快捷指令二维码':'QR code for the image-entry Shortcut','语音记账快捷指令二维码':'QR code for the voice-entry Shortcut','文字记账快捷指令二维码':'QR code for the text-entry Shortcut',
     '在 GitHub 查看 PRD Change Manager 源码':'View PRD Change Manager source on GitHub'
