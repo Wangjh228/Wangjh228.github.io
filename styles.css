@@ -1,9 +1,9 @@
 @font-face {
   font-family: 'Chill Shouzhuo';
-  src: url('./assets/ChillZhuo.woff2') format('woff2');
+  src: url('./assets/ChillZhuo-site-v1.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
-  font-display: swap;
+  font-display: block;
 }
 :root { color-scheme: light; --ink:#181818; --red:#c83137; --hand:'Chill Shouzhuo','Microsoft YaHei',sans-serif; }
 * { box-sizing:border-box; }
@@ -203,18 +203,18 @@ html[lang="en"] .surprise-quote .surprise-indented { margin-left:.7em; }
 /* Handwritten display text, quiet regular body text and darker subheadings. */
 @font-face {
   font-family:'Website Sans SC';
-  src:url('./assets/NotoSansSC-Light.otf') format('opentype');
+  src:url('./assets/NotoSansSC-Light-site-v1.woff2') format('woff2');
   font-weight:300;
   font-style:normal;
-  font-display:swap;
+  font-display:block;
 }
 :root { --body-font:'Website Sans SC','PingFang SC','Microsoft YaHei',sans-serif; --body-gray:#767676; --heading-gray:#333333; }
 @font-face {
   font-family:'Website Sans SC';
-  src:url('./assets/NotoSansSC-Regular.otf') format('opentype');
+  src:url('./assets/NotoSansSC-Regular-site-v1.woff2') format('woff2');
   font-weight:400;
   font-style:normal;
-  font-display:swap;
+  font-display:block;
 }
 body { font-weight:300; font-synthesis:none; }
 .education-content,.education h3,.education .experience-project h4,.project-repository,.project-cue,.shortcut-resources figcaption,.arrival-links { font-weight:300; }
